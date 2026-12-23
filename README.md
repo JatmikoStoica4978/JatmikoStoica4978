@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm JatmikoStoica4978 🎸
 
-<!--
-**JatmikoStoica4978/JatmikoStoica4978** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker. Talk is cheap, show me the code.
 
-Here are some ideas to get you started:
+> Hey, I'm a build engineer. Writing more OCaml. Speaks Bulgarian. Enjoys origami.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I once fixed a bug by deleting code.
+
+**What are you interested in?**
+Mostly side projects, self-hosting and self-hosting.
+
+**What do you do?**
+I'm a indie hacker. Curiosity-driven developer. Based in Salt Lake City, UT, USA.
+
+**What do you work with?**
+Rust & Linux, Python & SQL, Rust & WebAssembly, Haskell, TypeScript & Next.js.
+
+_Thanks for stopping by!_
